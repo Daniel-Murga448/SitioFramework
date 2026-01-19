@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML - Estructura Web</title>
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <style>
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #e34f26 0%, #f06529 100%); /* Colores de HTML5 */
+            border-bottom: 5px solid #212529;
+        }
+        .custom-card { border-radius: 15px; border: none; }
+        iframe { width: 100%; height: 400px; border-radius: 15px; border: 2px solid #dee2e6; margin-top: 20px; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; }
+        code { background-color: #f8f9fa; color: #d63384; padding: 2px 5px; border-radius: 4px; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="img/HTML-CSS-JAVA.png" alt="Logo" width="40" class="me-2">
+                <span class="fw-bold">Desarrollo <span class="text-warning">Web</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="index.html">INICIO</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-semibold" href="html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-outline-warning btn-sm ms-lg-3 mt-2 mt-lg-0 text-white" href="contacto.html">Contáctanos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient py-5 text-white text-center shadow-lg">
+        <div class="container py-4">
+            <img src="img/HTML.png" alt="Logo HTML" width="120" class="mb-3">
+            <h1 class="display-4 fw-bold mb-3">Introducción a HTML</h1>
+            <p class="fs-5 opacity-75">El lenguaje de marcado estándar para la web</p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <article class="card shadow p-4 p-md-5 custom-card">
+                    
+                    <h1 class="text-center text-danger fw-bold mb-4">HTML</h1>
+
+                    <div class="row align-items-center mb-5">
+                        <div class="col-md-9">
+                            <h2 class="fw-bold border-start border-4 border-danger ps-3">¿Qué es HTML?</h2>
+                            <p class="text-dark">HTML son las siglas de HyperText Markup Language (Lenguaje de Marcado de Hipertexto), un lenguaje de programación estándar que se utiliza para estructurar y presentar el contenido de una página web. Es la base de cualquier sitio web y organiza elementos como textos, imágenes, enlaces y tablas, permitiendo que los navegadores interpreten y muestren la información de manera estructurada. Se compone de etiquetas (como <code>&lt;p&gt;</code> para un párrafo) que definen la función de cada elemento en la página.</p>
+                        </div>
+                        <div class="col-md-3 text-center">
+                            <img src="img/HTM-2.png" alt="Imagen Html" class="img-fluid rounded shadow-sm">
+                        </div>
+                    </div>
+
+                    <div class="row g-4 mb-5">
+                        <div class="col-md-6">
+                            <div class="p-3 border-start border-danger border-2 bg-light rounded">
+                                <h4 class="fw-bold">Estructura el contenido:</h4>
+                                <p>HTML define la jerarquía del contenido, como títulos, párrafos y listas.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-3 border-start border-danger border-2 bg-light rounded">
+                                <h4 class="fw-bold">Utiliza etiquetas:</h4>
+                                <p>Está compuesto por etiquetas que encierran el contenido y le dan un significado por ejemplo, <code>&lt;h1&gt;</code> para un encabezado principal o <code>&lt;img&gt;</code> para una imagen.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-3 border-start border-danger border-2 bg-light rounded">
+                                <h4 class="fw-bold">Crea enlaces:</h4>
+                                <p>Permite crear enlaces (hipertexto) que conectan a otras páginas, archivos o ubicaciones dentro de la misma página.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-3 border-start border-danger border-2 bg-light rounded">
+                                <h4 class="fw-bold">Funciona con otros lenguajes:</h4>
+                                <p>Trabaja en conjunto con otros lenguajes como CSS para el diseño visual y JavaScript para la interactividad, creando así sitios web dinámicos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="text-center mb-5">
+                        <img src="img/HTML-3.png" alt="Imagen Html 3" class="img-fluid rounded shadow" style="max-width: 400px;">
+                    </div>
+
+                    <div class="bg-dark text-white p-4 rounded-4 mb-5 shadow">
+                        <h2 class="fw-bold text-warning">Versiones de HTML</h2>
+                        <p class="opacity-90">La evolución de HTML incluye versiones clave desde HTML 2.0 (1995), que estableció las bases de la web, hasta HTML 4.01 (1999), que mejoró el soporte para CSS. La versión más importante y el estándar actual es HTML 5, que introdujo cambios significativos. HTML 5 facilita la interpretación del contenido con etiquetas semánticas (como <code>&lt;header&gt;</code> y <code>&lt;footer&gt;</code>), añadió nuevas capacidades multimedia (como la etiqueta <code>&lt;canvas&gt;</code>) y mejoró el rendimiento general. Las versiones recientes (5.1, 5.2, etc.) continúan la evolución bajo un estándar "vivo" o "living standard".</p>
+                        <div class="text-center mt-3">
+                            <img src="img/Versions-Html.png" alt="Imagen Html Versiones" class="img-fluid rounded bg-white p-2" width="300">
+                        </div>
+                    </div>
+
+                    <div class="mt-4">
+                        <h3 class="fw-bold"><span class="badge bg-danger">Video</span> Introducción a HTML</h3>
+                        <p class="text-secondary mt-2">Aquí te dejo un video donde podrás encontrar una introducción más a HTML:</p>
+                        <iframe src="https://www.youtube.com/embed/lZeH53-EdjA" allowfullscreen></iframe>
+                    </div>
+
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-5 mt-5">
+        <div class="container">
+            <p class="mb-1 fw-semibold">Introducción a los lenguajes del desarrollo web | Tarea de Tecnologías Web</p>
+            <p class="small text-secondary mb-0">&copy; 2025 Daniel Murga. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

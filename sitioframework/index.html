@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lenguajes de desarrollo web</title>
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <style>
+        
+        :root {
+            --glass-bg: rgba(255, 255, 255, 0.9);
+        }
+        
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            border-bottom: 5px solid #ffc107; /* Un detalle en amarillo para resaltar */
+        }
+
+        /* Efecto para las tarjetas */
+        .custom-card {
+            transition: transform 0.3s ease;
+            border-radius: 15px;
+        }
+        .custom-card:hover {
+            transform: translateY(-5px);
+        }
+
+        iframe { width: 100%; height: 250px; border-radius: 15px; border: 2px solid #dee2e6; }
+        
+        /* Ajuste de fuente para que se vea más limpio */
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="img/HTML-CSS-JAVA.png" alt="Logo" width="40" class="me-2">
+                <span class="fw-bold">Desarrollo <span class="text-warning">Web</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active fw-semibold" href="index.html">INICIO</a></li>
+                    <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-outline-warning btn-sm ms-lg-3 mt-2 mt-lg-0" href="contacto.html text-white">Contáctanos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient py-5 text-white text-center shadow-lg">
+        <div class="container py-4">
+            <h1 class="display-4 fw-bold mb-3">Introducción a los Lenguajes Web</h1>
+            <p class="fs-5 opacity-75">Domina las herramientas fundamentales para crear el internet del futuro</p>
+        </div>
+    </header>
+
+    <main class="container mt-n5">
+        <div class="row">
+            <article class="col-lg-8">
+                <div class="card shadow border-0 p-4 mb-4 custom-card">
+                    <h2 class="fw-bold text-dark border-start border-4 border-primary ps-3 mb-4">¿Qué es Desarrollo Web?</h2>
+                    <p class="text-dark leading-relaxed">El desarrollo web es el proceso de crear y mantener sitios web y aplicaciones web, lo que abarca una amplia gama de tareas como la codificación, el diseño, la gestión de contenidos y la administración del servidor. Este campo se divide principalmente en desarrollo frontend, que se enfoca en la parte visual e interactiva con el usuario, y desarrollo backend, que maneja la lógica del servidor, las bases de datos y las APIs.</p>
+                    
+                    <h2 class="mt-5 fw-bold text-dark">¿Cuáles son sus principales lenguajes de programación?</h2>
+                    <p class="text-dark mb-4">Los principales lenguajes de programación para desarrollo web son JavaScript, HTML y CSS (para el lado del cliente o front-end), y Python, Java, y PHP (para el lado del servidor o back-end). Otros lenguajes importantes incluyen TypeScript, SQL para bases de datos y Ruby. La elección depende de si se enfoca en el front-end, el back-end o si busca una solución full-stack. Pero aquí nos vamos a enfocar en HTML, CSS y JavaScript.</p>
+
+                    <div class="row mt-4">
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100 border-0 shadow-sm custom-card text-center">
+                                <div class="p-4">
+                                    <img src="img/HTML.png" alt="Logo HTML" width="80" class="mb-3">
+                                    <h5 class="fw-bold text-danger">HTML</h5>
+                                    <p class="small text-dark">Es el lenguaje de marcado estándar para estructurar el contenido de las páginas web, como encabezados, párrafos e imágenes.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100 border-0 shadow-sm custom-card text-center">
+                                <div class="p-4">
+                                    <img src="img/CSS.png" alt="Logo CSS" width="80" class="mb-3">
+                                    <h5 class="fw-bold text-primary">CSS</h5>
+                                    <p class="small text-dark">Se utiliza para dar estilo y presentación a la estructura HTML, definiendo el diseño visual.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100 border-0 shadow-sm custom-card text-center">
+                                <div class="p-4">
+                                    <img src="img/JavaScript.png" alt="Logo JS" width="80" class="mb-3">
+                                    <h5 class="fw-bold text-warning">JavaScript</h5>
+                                    <p class="small text-dark">Es fundamental para la interactividad, permitiendo añadir dinamismo y funcionalidades dinámicas a las páginas web.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="alert alert-warning border-0 shadow-sm d-flex align-items-center mt-2" role="alert">
+                        <span class="fs-4 me-3">💡</span>
+                        <div>
+                            <strong>Nota:</strong> Para ver los detalles de la estructura, el estilo y el comportamiento, consulta la barra de navegación principal.
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <aside class="col-lg-4">
+                <div class="card shadow-sm border-0 p-3 mb-4 custom-card bg-white">
+                    <h4 class="fw-bold text-center mb-3">Video Explicativo</h4>
+                    <iframe src="https://www.youtube.com/embed/kgXtLcb9efM" title="YouTube video" allowfullscreen></iframe>
+                </div>
+
+                <div class="card shadow-sm border-0 p-3 bg-white custom-card">
+                    <h4 class="fw-bold mb-3 border-bottom pb-2">Otras Páginas de Interés</h4>
+                    <div class="list-group list-group-flush">
+                        <a href="https://developer.mozilla.org/es/docs/Web" target="_blank" class="list-group-item list-group-item-action border-0 px-0 text-primary">
+                            🚀 Tecnología web para desarrolladores
+                        </a>
+                        <a href="https://www.w3schools.com/html/" target="_blank" class="list-group-item list-group-item-action border-0 px-0 text-primary">
+                            📚 Aprende HTML
+                        </a>
+                        <a href="https://es.javascript.info/" target="_blank" class="list-group-item list-group-item-action border-0 px-0 text-primary">
+                            💻 Info JavaScript
+                        </a>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-5 mt-5">
+        <div class="container">
+            <p class="mb-1 fw-semibold">Introducción a los lenguajes del desarrollo web | Tarea de Tecnologías Web</p>
+            <p class="small text-secondary mb-0">&copy; 2025 Daniel Murga. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

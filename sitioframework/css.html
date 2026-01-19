@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - Diseño y Estilo</title>
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <style>
+        /* Mismo estilo de las páginas anteriores para coherencia total */
+        .hero-gradient {
+            background: linear-gradient(135deg, #0277bd 0%, #004481 100%); /* Azul característico de CSS */
+            border-bottom: 5px solid #ffc107;
+        }
+        .custom-card { border-radius: 15px; border: none; }
+        iframe { width: 100%; height: 400px; border-radius: 15px; border: 2px solid #dee2e6; margin-top: 20px; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; }
+        code { background-color: #f8f9fa; color: #0277bd; padding: 2px 5px; border-radius: 4px; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="img/HTML-CSS-JAVA.png" alt="Logo" width="40" class="me-2">
+                <span class="fw-bold"> Desarrollo <span class="text-warning">Web</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="index.html">INICIO</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-semibold" href="css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-outline-warning btn-sm ms-lg-3 mt-2 mt-lg-0 text-white" href="contacto.html">Contáctanos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient py-5 text-white text-center shadow-lg">
+        <div class="container py-4">
+            <img src="img/CSS-PR.png" alt="Logo CSS" width="120" class="mb-3">
+            <h1 class="display-4 fw-bold mb-3">Introducción a CSS</h1>
+            <p class="fs-5 opacity-75">El lenguaje que da vida y estilo a la web</p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <article class="card shadow p-4 p-md-5 custom-card">
+                    
+                    <h1 class="text-center text-primary fw-bold mb-4">CSS</h1>
+
+                    <div class="row align-items-center mb-5">
+                        <div class="col-md-9">
+                            <h2 class="fw-bold border-start border-4 border-primary ps-3">¿Qué es CSS?</h2>
+                            <p class="text-dark">CSS son las siglas de Cascading Style Sheets (Hojas de Estilo en Cascada). Es un lenguaje que se utiliza para dar estilo y formato a los documentos web, separando la presentación del contenido. Permite controlar aspectos visuales como colores, tipografías, márgenes, diseño y posicionamiento de elementos en una página HTML.</p>
+                        </div>
+                        <div class="col-md-3 text-center">
+                            <img src="img/css-2.png" alt="Logo css 2" class="img-fluid rounded shadow-sm">
+                        </div>
+                    </div>
+
+                    <div class="row g-4 mb-5">
+                        <div class="col-md-6">
+                            <div class="p-3 border-start border-primary border-2 bg-light rounded h-100">
+                                <h4 class="fw-bold">Separación de estructura y presentación:</h4>
+                                <p>CSS se encarga del "cómo se ve" una página web, mientras que HTML se encarga de la estructura y el contenido. Esto facilita la gestión y el mantenimiento.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-3 border-start border-primary border-2 bg-light rounded h-100">
+                                <h4 class="fw-bold">Funcionalidad:</h4>
+                                <p>Se utiliza para definir la apariencia de los elementos, como cambiar el color de un encabezado, el tamaño de la fuente, o la disposición de los elementos.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-12">
+                            <div class="p-3 border-start border-primary border-2 bg-light rounded">
+                                <h4 class="fw-bold">Flexibilidad y adaptabilidad:</h4>
+                                <p class="mb-0">CSS hace que sea más fácil crear diseños responsivos que se adaptan a diferentes tamaños de pantalla, como en móviles y tablets.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-dark text-white p-4 rounded-4 mb-5 shadow">
+                        <div class="row align-items-center">
+                            <div class="col-md-8">
+                                <h2 class="fw-bold text-info">Cómo funciona</h2>
+                                <p>CSS funciona mediante "reglas" que constan de un "selector" y un conjunto de propiedades y valores. Existen tres métodos clave para aplicar estas reglas:</p>
+                                <ul class="small opacity-90">
+                                    <li><strong>Hojas de Estilo Externas:</strong> Archivo .css aparte (Recomendado).</li>
+                                    <li><strong>Estilos Internos:</strong> Dentro de la etiqueta <code>&lt;style&gt;</code> en el head.</li>
+                                    <li><strong>Estilos en Línea:</strong> Directamente en el atributo style del elemento.</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4 text-center">
+                                <img src="img/CCS-3.png" alt="Css 3" class="img-fluid rounded bg-white p-2">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-4">
+                        <h3 class="fw-bold text-center mb-3">Video Informativo</h3>
+                        <p class="text-secondary text-center">Aquí te dejo un video donde podrás encontrar más información sobre CSS:</p>
+                        <iframe src="https://www.youtube.com/embed/yF5xtcLjTMo" allowfullscreen></iframe>
+                    </div>
+
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-5 mt-5">
+        <div class="container">
+            <p class="mb-1 fw-semibold">Introducción a los lenguajes del desarrollo web | Tarea de Tecnologías Web</p>
+            <p class="small text-secondary mb-0">&copy; 2025 Daniel Murga. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

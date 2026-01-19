@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctanos - Desarrollo Web</title>
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <style>
+        /* Mismo estilo de las páginas anteriores para coherencia total */
+        .hero-gradient {
+            background: linear-gradient(135deg, #6c757d 0%, #343a40 100%); /* Gris oscuro profesional */
+            border-bottom: 5px solid #ffc107;
+        }
+        .custom-card { border-radius: 20px; border: none; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; }
+        
+        /* Estilo para que el formulario se vea mejor */
+        .form-control:focus {
+            border-color: #ffc107;
+            box-shadow: 0 0 0 0.25rem rgba(255, 193, 7, 0.25);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="img/HTML-CSS-JAVA.png" alt="Logo" width="40" class="me-2">
+                <span class="fw-bold"> Desarrollo <span class="text-warning">Web</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="index.html">INICIO</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="javascript.html">JavaScript</a></li>
+                    <li class="nav-item"><a class="nav-link active btn btn-warning btn-sm ms-lg-3 mt-2 mt-lg-0 text-dark" href="contacto.html">Contáctanos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient py-5 text-white text-center shadow-lg">
+        <div class="container py-4">
+            <img src="img/Contacto.png" alt="Logo Contacto" width="120" class="mb-3">
+            <h1 class="display-4 fw-bold mb-3">Contáctanos</h1>
+            <p class="fs-5 opacity-75">¿Tienes dudas? Estamos aquí para ayudarte</p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-6 col-md-8">
+                <article class="card shadow-lg p-4 p-md-5 custom-card">
+                    <h2 class="text-center fw-bold mb-2">Formulario de Contacto</h2>
+                    <p class="text-center text-secondary mb-4">Completa tus datos y envíanos tu consulta</p>
+                    
+                    <form action="#" method="POST">
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label fw-bold">Tu Nombre:</label>
+                            <input type="text" class="form-control form-control-lg" id="nombre" name="nombre" placeholder="Ej: Daniel Murga" required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-bold">Tu Correo:</label>
+                            <input type="email" class="form-control form-control-lg" id="email" name="email" placeholder="nombre@correo.com" required>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="mensaje" class="form-label fw-bold">Tu Mensaje:</label>
+                            <textarea class="form-control form-control-lg" id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu consulta aquí..." required></textarea>
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg fw-bold shadow-sm">Enviar Formulario</button>
+                            <button type="reset" class="btn btn-outline-secondary btn-sm border-0">Limpiar datos</button>
+                        </div>
+                    </form>
+
+                </article>
+
+                <div class="mt-4 alert alert-light border-0 shadow-sm text-center py-3">
+                    <p class="mb-0 small text-muted text-uppercase fw-bold">Atención al cliente</p>
+                    <p class="mb-0">Responderemos a tu solicitud en menos de 24 horas.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-5 mt-5">
+        <div class="container">
+            <p class="mb-1 fw-semibold">Introducción a los lenguajes del desarrollo web | Tarea de Tecnologías Web</p>
+            <p class="small text-secondary mb-0">&copy; 2025 Daniel Murga. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
